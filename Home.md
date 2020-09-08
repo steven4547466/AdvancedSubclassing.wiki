@@ -2,6 +2,8 @@
 
 ### This wiki will teach you all you need to know about making your own subclasses.
 
+Check out [getting started](https://github.com/steven4547466/AdvancedSubclassing/wiki/Getting-Started)!
+
 #### Default config:
 ```yml
 Subclass:
