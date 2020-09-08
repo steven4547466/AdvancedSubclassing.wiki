@@ -7,7 +7,7 @@ If you believe you've encountered an issue, there is a `Debug` option that is se
 Making a subclass is really easy, under `classes:` you're going to write `Name of class: Role to apply to`, please make sure you're using a decent text editor (or a yml editor, preferably). For example, if I wanted a class called "Elite MTF" and apply it to NTFCommander, it'd look like this:
 ```yml
   classes:
-    Elite MTF: NTFCommander
+    Elite MTF: NtfCommander
 ```
 
 While everything before the colon (`:`) is up to you, what comes after it is what's called a RoleType, you can find a list of RoleTypes [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/RoleTypes). This is the role that players that need to be to get this subclass.
