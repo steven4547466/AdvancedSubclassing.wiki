@@ -130,7 +130,7 @@ This is where the cooler custom stuff comes in. Currently there are only 3 abili
     - InvisibleUntilInteract
 ```
 
-This value is a list of [AbilityTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/AbilityTypes). It may be empty, if that's the case, the value should be `MTF Elite: {}`
+This value is a list of [AbilityTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/AbilityTypes). It may be empty, if that's the case, the value should be `MTF Elite: {}`. If the ability has certain options, you will need to place them in the correct place, some abilities have options that are required, some don't this is further explained in the list of abilities.
 
 # Editing subclass options - ability cooldowns
 You can set custom cooldowns for abilities that have cooldowns, currently only 2 do. For more info, [see here](https://github.com/steven4547466/AdvancedSubclassing/wiki/AbilityTypes).
