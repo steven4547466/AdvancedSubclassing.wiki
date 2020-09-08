@@ -10,7 +10,7 @@ Making a subclass is really easy, under `classes:` you're going to write `Name o
     Elite MTF: NtfCommander
 ```
 
-While everything before the colon (`:`) is up to you, what comes after it is what's called a RoleType, you can find a list of RoleTypes [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/RoleTypes). This is the role that players that need to be to get this subclass.
+While everything before the colon (`:`) is up to you, what comes after it is what's called a RoleType, you can find a list of RoleTypes [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/RoleTypes). This is the role that players need to be to get this subclass.
 
 Once you do this, you **must** complete the following steps or the plugin will error somewhere.
 
