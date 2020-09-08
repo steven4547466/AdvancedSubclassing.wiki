@@ -14,7 +14,7 @@ While everything before the colon (`:`) is up to you, what comes after it is wha
 
 Once you do this, you **must** complete the following steps or the plugin will error somewhere.
 
-This guild will use `Elite MTF` as the class, replace it appropriately.
+This guide will use `Elite MTF` as the class, replace it appropriately.
 
 # Editing subclass options - Strings
 You may find it weird that everything is split up, but this needs to be this way to keep the code clean. You must have these 2 values in `classes_options_strings` for your subclass:
