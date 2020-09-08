@@ -8,5 +8,9 @@
   - This ability has an additional float option called `HealGrenadeFlashHealAmount`, it is not required, the default amount is a full heal.
 - BypassTeslaGates (cooldown) - Allows the player to bypass all tesla gates.
 - InfiniteSprint - Allows the player to sprint infinitely.
+- Disable096Trigger - Stops the player from triggering 096.
+- Disable173Stop - Stops the player from stopping 173.
+- Revive (cooldown) - Allows the player to revive people that were on their team and have not yet respawned.
+  - This ability uses a command. Typing `.revive` into the console will trigger it. You can bind this to a key by typing `cmdbind <key> .revive` into your console.
 
-Please suggest abilities to me on discord in an issue!
+Please suggest abilities to me on discord or in an issue!
