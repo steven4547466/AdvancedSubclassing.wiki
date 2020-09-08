@@ -99,7 +99,7 @@ This value is a list, there must be at least one value in this list.
 
 # Editing subclass options - spawn items
 These are the items the class will spawn with, this will override the default spawn items. To use the default, the list should contain one value, and that value must be `None`. This is a list of [ItemTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/ItemTypes).
-``yml
+```yml
   classes_options_spawn_items:
     Elite MTF:
     - KeycardO5
