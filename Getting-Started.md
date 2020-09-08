@@ -1,1 +1,147 @@
-Initial
+The config may seem really daunting at first. But if you keep it organized (it will get really big regardless of how you organize), you'll be able to find your way around everything easily.
+
+# Debugging
+If you believe you've encountered an issue, there is a `Debug` option that is set to false by default, toggle this on for some more information.
+
+# Making a subclass
+Making a subclass is really easy, under `classes:` you're going to write `Name of class: Role to apply to`, please make sure you're using a decent text editor (or a yml editor, preferably). For example, if I wanted a class called "Elite MTF" and apply it to NTFCommander, it'd look like this:
+```yml
+  classes:
+    Elite MTF: NTFCommander
+```
+
+While everything before the colon (`:`) is up to you, what comes after it is what's called a RoleType, you can find a list of RoleTypes [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/RoleTypes). This is the role that players that need to be to get this subclass.
+
+Once you do this, you **must** complete the following steps or the plugin will error somewhere.
+
+This guild will use `Elite MTF` as the class, replace it appropriately.
+
+# Editing subclass options - Strings
+You may find it weird that everything is split up, but this needs to be this way to keep the code clean. You must have these 2 values in `classes_options_strings` for your subclass:
+```yml
+classes_options_strings:
+    Elite MTF:
+      GotClassMessage: You are an Elite MTF Commander.
+      AbilityCooldownMessage: Your {ability} is on cooldown for {seconds} seconds!
+```
+
+- GotClassMessage - The message the user sees when they get the class.
+- AbilityCooldownMessage - The message players see when they attempt to use an ability that's on cooldown.
+
+You can put whatever you want in them, but you must have these values. Though, if you have no abilities, you don't really need `AbilityCooldownMessage`, but it's safe to have the default in there.
+
+You may notice `{ability}` and `{seconds}` in the AbilityCooldownMessage, these are replaced with the ability name and remaining cooldown respectively.
+
+# Editing subclass options - booleans
+Every value in this must be in your config for every subclass, each value may be `true` or `false`:
+```yml
+  classes_options_bool:
+    Elite MTF:
+      Enabled: true
+      DisregardHasFF: false
+      HasFriendlyFire: false
+      DisregardTakesFF: false
+      TakesFriendlyFire: false
+```
+
+Here's what each option does:
+- Enabled - Enables the class.
+- DisregardHasFF - Disregards the value beneath it and uses the server default for friendly fire.
+- HasFriendlyFire - Enables friendly fire for this subclass, useful for traitorous subclasses, when a player with this option shoots a person on their team, everyone may shoot them regardless of `DisregardTakesFF` and `TakesFriendlyFire`.
+- DisregardTakesFF - Disregards the value beneath it and uses the server default for friendly fire.
+- TakesFriendlyFire - Whether players on the same team of this subclass may shoot the player and may not be shot back.
+
+# Editing subclass options - integers
+These are normally base stats of the class. It looks like this, all values must be present, even if they are 0, use -1 for default.
+```yml
+  classes_options_int:
+    Elite MTF:
+      MaxHealth: 100
+      HealthOnSpawn: 100
+      MaxArmor: 100
+      ArmorOnSpawn: 100
+```
+
+As stated above, you must have every value, use -1 for the default value.
+
+- MaxHealth - Max health of the class.
+- HealthOnSpawn - The health the class spawns with.
+- MaxArmor - The max amount of armor the class has.
+- ArmorOnSpawn - The armor the class has on spawn. 
+
+Armor is a value that decreases over the course of the game.
+
+# Editing subclass options - floats
+Currently, the only option as a float is the chance to get the class. It's worth noting each chance is individual, internally, it goes over every class and calculates the chance separately, so you can technically have classes with subclasses that have more than 100% chance of occurring in total and not get one.
+
+A float is basically a decimal value.
+```yml
+  classes_options_float:
+    Elite MTF:
+      ChanceToGet: 2
+```
+
+- ChanceToGet - The chance to get this class, not calculated with other classes for the same role.
+
+
+# Editing subclass options - spawns
+You may have a list of [RoomTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/RoomTypes) where this class is teleported to at the start of the round. Use `Unknown` for the default spawn location.
+```yml
+  classes_options_spawns:
+    Elite MTF:
+    - Unknown
+    - HczChkpA
+```
+
+For a list of RoomTypes, go [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/RoomTypes).
+
+This value is a list, there must be at least one value in this list.
+
+# Editing subclass options - spawn items
+These are the items the class will spawn with, this will override the default spawn items. To use the default, the list should contain one value, and that value must be `None`. This is a list of [ItemTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/ItemTypes).
+``yml
+  classes_options_spawn_items:
+    Elite MTF:
+    - KeycardO5
+    - GunE11SR
+    - Flashlight
+    - GrenadeFrag
+```
+
+This value is a list, it may be empty, if that's the case the value is `MTF Elite: {}`
+
+# Editing subclass options - ammo
+You can edit the default values of how must ammo a player has. This is a list that **must** contain the following 3 items. Use -1 for default.
+```yml
+  classes_options_ammo_on_spawn:
+    Elite MTF:
+      Nato556: 500
+      Nato762: 500
+      Nato9: 500
+```
+
+These are the 3 ammo types in the game and they must be present, you can use -1 for the default value.
+
+# Editing subclass options - abilities
+This is where the cooler custom stuff comes in. Currently there are only 3 abilities, please suggest more! This is a list, it may be empty.
+```yml
+  classes_options_abilities:
+    Elite MTF:
+    - InvisibleUntilInteract
+```
+
+This value is a list of [AbilityTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/AbilityTypes). It may be empty, if that's the case, the value should be `MTF Elite: {}`
+
+# Editing subclass options - ability cooldowns
+You can set custom cooldowns for abilities that have cooldowns, currently only 2 do. For more info, [see here](https://github.com/steven4547466/AdvancedSubclassing/wiki/AbilityTypes).
+```yml
+  classes_options_ability_cooldowns:
+    Elite MTF:
+      InvisibleUntilInteract: 5
+```
+
+This value is a list of floats, you may use decimals. It may be empty, if that's the case, the value should be `MTF Elite: {}`. This list should contain all abilites that could have cooldowns that the class has, even if you set them to 0.
+
+# Final words
+
+Please take time to think of abilities I can add. The more customization, the better!
