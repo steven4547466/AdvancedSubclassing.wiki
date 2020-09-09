@@ -14,6 +14,13 @@
   - This ability uses a command. Typing `.revive` into the console will trigger it. You can bind this to a key by typing `cmdbind <key> .revive` into your console.
 - Echolocate (cooldown) - Allows 939 to type `.locate` in their console to show all players in a configurable radius, defaulting to 10.
   - This ability has an additional float option called `EcholocateRadius`, it is not required, the default value is 10. You can bind this to a key by typing `cmdbind <key> .locate` into your console.
-- Scp939Vision - Gives the player 939-like vision and allows them to use `.locate`, if given the Echolocate ability.
+- Scp939Vision - Gives the player 939-like vision and allows them to use `.locate`, if given the Echolocate ability. 
+- NoArmorDecay - Disables natural armor decay.
+- NoClip (cooldown) - Allows the player access to `.noclip` in console
+  - This ability has an additional float option called `NoClipTime` that will auto disable/enable noclip after a certain amount of time. This is not required and by default, it won't disable noclip automatically. You can bind this to a key by typing `cmdbind <key> .noclip` into your console.
+- NoSCP207Damage - Disables 207 damage.
+- NoSCPDamage - Disables damage from playable SCPs.
+- NoHumanDamage - Disables damage from any human.
+- InfiniteAmmo - Gives the player infinite ammo.
 
 Please suggest abilities to me on discord or in an issue!
