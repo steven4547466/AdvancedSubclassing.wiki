@@ -143,7 +143,7 @@ You can set custom cooldowns for abilities that have cooldowns, currently only 2
       InvisibleUntilInteract: 5
 ```
 
-This value is a list of floats, you may use decimals. It may be empty, if that's the case, the value should be `Elite MTF: []`. This list should contain all abilites that could have cooldowns that the class has, even if you set them to 0.
+This value is a map of floats, you may use decimals. It may be empty, if that's the case, the value should be `Elite MTF: {}`. This list should contain all abilites that could have cooldowns that the class has, even if you set them to 0.
 
 # Final words
 
