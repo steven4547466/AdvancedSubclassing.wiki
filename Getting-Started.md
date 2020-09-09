@@ -29,6 +29,7 @@ classes_options_strings:
 - AbilityCooldownMessage - The message players see when they attempt to use an ability that's on cooldown.
 - Badge (optional) - A badge for the player.
 - BadgeColor (optional) - The color of the badge. See [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/Colors) for a list of acceptable colors.
+- CassieMessage (optional) - A message that will be announced by CASSIE when this subclass spawns. This list does not repeat. See [here](https://steamcommunity.com/sharedfiles/filedetails/?id=1577299753) for a list of words and phrases CASSIE can say.
 
 You can put whatever you want in them, but you must have these values. Though, if you have no abilities, you don't really need `AbilityCooldownMessage`, but it's safe to have the default in there.
 
