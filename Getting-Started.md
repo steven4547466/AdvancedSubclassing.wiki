@@ -75,7 +75,7 @@ As stated above, you must have every value, use -1 for the default value.
 Armor is a value that decreases over the course of the game.
 
 # Editing subclass options - floats
-Currently, the only option as a float is the chance to get the class. It's worth noting each chance is individual, internally, it goes over every class and calculates the chance separately, so you can technically have classes with subclasses that have more than 100% chance of occurring in total and not get one.
+Currently, the only required float options is the chance to get the class. It's worth noting each chance is individual, internally, it goes over every class and calculates the chance separately, so you can technically have classes with subclasses that have more than 100% chance of occurring in total and not get one.
 
 A float is basically a decimal value.
 ```yml
