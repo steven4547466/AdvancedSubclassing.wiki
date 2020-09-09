@@ -111,7 +111,7 @@ These are the items the class will spawn with, this will override the default sp
     - GrenadeFrag
 ```
 
-This value is a list, it may be empty, if that's the case the value is `Elite MTF: {}`
+This value is a list, it may be empty, if that's the case the value is `Elite MTF: []`
 
 # Editing subclass options - ammo
 You can edit the default values of how must ammo a player has. This is a list that **must** contain the following 3 items. Use -1 for default.
@@ -133,7 +133,7 @@ This is where the cooler custom stuff comes in. This is a list, it may be empty.
     - InvisibleUntilInteract
 ```
 
-This value is a list of [AbilityTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/AbilityTypes). It may be empty, if that's the case, the value should be `Elite MTF: {}`. If the ability has certain options, you will need to place them in the correct place, some abilities have options that are required, some don't this is further explained in the list of abilities.
+This value is a list of [AbilityTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/AbilityTypes). It may be empty, if that's the case, the value should be `Elite MTF: []`. If the ability has certain options, you will need to place them in the correct place, some abilities have options that are required, some don't this is further explained in the list of abilities.
 
 # Editing subclass options - ability cooldowns
 You can set custom cooldowns for abilities that have cooldowns, currently only 2 do. For more info, [see here](https://github.com/steven4547466/AdvancedSubclassing/wiki/AbilityTypes).
@@ -143,7 +143,7 @@ You can set custom cooldowns for abilities that have cooldowns, currently only 2
       InvisibleUntilInteract: 5
 ```
 
-This value is a list of floats, you may use decimals. It may be empty, if that's the case, the value should be `Elite MTF: {}`. This list should contain all abilites that could have cooldowns that the class has, even if you set them to 0.
+This value is a list of floats, you may use decimals. It may be empty, if that's the case, the value should be `Elite MTF: []`. This list should contain all abilites that could have cooldowns that the class has, even if you set them to 0.
 
 # Final words
 
