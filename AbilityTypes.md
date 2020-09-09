@@ -18,7 +18,7 @@
 - NoArmorDecay - Disables natural armor decay.
 - NoClip (cooldown) - Allows the player access to `.noclip` in console
   - This ability has an additional float option called `NoClipTime` that will auto disable/enable noclip after a certain amount of time. This is not required and by default, it won't disable noclip automatically. You can bind this to a key by typing `cmdbind <key> .noclip` into your console.
-- NoSCP207Damage - Disables 207 damage.
+- NoSCP207Damage - Disables damage from SCP-207.
 - NoSCPDamage - Disables damage from playable SCPs.
 - NoHumanDamage - Disables damage from any human.
 - InfiniteAmmo - Gives the player infinite ammo.
