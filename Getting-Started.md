@@ -17,7 +17,7 @@ Once you do this, you **must** complete the following steps or the plugin will e
 This guide will use `Elite MTF` as the class, replace it appropriately.
 
 # Editing subclass options - Strings
-You may find it weird that everything is split up, but this needs to be this way to keep the code clean. You must have these 2 values in `classes_options_strings` for your subclass:
+You may find it weird that everything is split up, but this needs to be this way to keep the code clean.
 ```yml
 classes_options_strings:
     Elite MTF:
@@ -27,6 +27,8 @@ classes_options_strings:
 
 - GotClassMessage - The message the user sees when they get the class.
 - AbilityCooldownMessage - The message players see when they attempt to use an ability that's on cooldown.
+- Badge (optional) - A badge for the player.
+- BadgeColor (optional) - The color of the badge. See [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/Colors) for a list of acceptable colors.
 
 You can put whatever you want in them, but you must have these values. Though, if you have no abilities, you don't really need `AbilityCooldownMessage`, but it's safe to have the default in there.
 
