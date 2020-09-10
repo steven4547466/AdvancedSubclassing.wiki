@@ -17,7 +17,7 @@ Subclass:
   classes_options_strings:
     ExampleClass:
       GotClassMessage: You are an ExampleClass, this is an example.
-      AbilityCooldownMessage: Your {ability} is on cooldown for {seconds} seconds!
+      AbilityCooldownMessage: Your {ability} ability is on cooldown for {seconds} seconds!
   # The list of subclass true/false options. Please see the github wiki for more info.
   classes_options_bool:
     ExampleClass:
@@ -26,8 +26,6 @@ Subclass:
       HasFriendlyFire: false
       DisregardTakesFF: false
       TakesFriendlyFire: false
-      DisregardTakesFFAfterFF: false
-      TakesFriendlyFireAfterFriendlyFire: false
   # The list of subclass integer options. Please see the github wiki for more info.
   classes_options_int:
     ExampleClass:
@@ -42,7 +40,7 @@ Subclass:
   # The list of subclass spawn locations. Please see the github wiki for more info.
   classes_options_spawns:
     ExampleClass:
-    - LczClassDSpawn
+    - Unknown
   # The list of subclass spawn items. Please see the github wiki for more info.
   classes_options_spawn_items:
     ExampleClass:
@@ -57,9 +55,21 @@ Subclass:
   classes_options_abilities:
     ExampleClass:
     - PryGates
+    - GodMode
+    - InvisibleUntilInteract
   # The list of subclass ability cooldowns. Please see the github wiki for more info.
   classes_options_ability_cooldowns:
     ExampleClass:
       PryGates: 5
+      InvisibleUntilInteract: 5
+  # The list of subclasses that this subclass can fire upon regardless of other friendly fire rules.
+  advanced_ff_rules:
+    ExampleClass: []
+  # The list of effects this player could apply when they deal damage to another player. Please see the wiki for more info.
+  on_hit_effects:
+    ExampleClass: []
+  # The list of effects this player has on spawn. Please see the wiki for more info.
+  on_spawn_effects:
+    ExampleClass: []
 
 ```
