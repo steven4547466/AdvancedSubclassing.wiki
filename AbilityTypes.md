@@ -28,5 +28,7 @@
   - This ability is a command. Type `.necro` into your console while looking at a dead body to activate. You can bind this to a key by typing `cmdbind <key> .necro` into your console.
 - FlashImmune - Makes the player immune to flashbangs, but blurs their vision and slows them.
 - GrenadeImmune - Makes the player immune to frag grenades, but heavily blurs their vision and slows them.
+- CantBeSacraficed - Prevents the player from going into the femur breaker.
+- CantActivateFemurBreaker - Prevents the player from activating the femur breaker.
 
 Please suggest abilities to me on discord or in an issue!
