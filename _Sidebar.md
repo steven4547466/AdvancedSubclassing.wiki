@@ -1,7 +1,7 @@
 - [Home](https://github.com/steven4547466/AdvancedSubclassing/wiki)
 - [Getting Started](https://github.com/steven4547466/AdvancedSubclassing/wiki/Getting-Started)
 - [On Hit Effects](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-hit-effects)
-- [On Spawn Effects](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-hit-effects)
+- [On Spawn Effects](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-spawn-effects)
 - [Remote Admin Commands](https://github.com/steven4547466/AdvancedSubclassing/wiki/Remote-Admin-Commands)
 - Types
   - [AbilityTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/AbilityTypes)
