@@ -75,7 +75,7 @@ As stated above, you must have every value, use -1 for the default value.
 Armor is a value that decreases over the course of the game.
 
 # Editing subclass options - floats
-Currently, the only required float options is the chance to get the class. It's worth noting each chance is individual, internally, it goes over every class and calculates the chance separately, so you can technically have classes with subclasses that have more than 100% chance of occurring in total and not get one.
+Currently, the only required float option is the chance to get the class. It's worth noting each chance is individual, internally, it goes over every class and calculates the chance separately, so you can technically have classes with subclasses that have more than 100% chance of occurring in total and not get one.
 
 A float is basically a decimal value.
 ```yml
@@ -85,6 +85,12 @@ A float is basically a decimal value.
 ```
 
 - ChanceToGet - The chance to get this class, not calculated with other classes for the same role.
+- ScaleX (optional) - The player's model scale across the X axis.
+- ScaleY (optional) - The player's model scale across the Y axis.
+- ScaleZ (optional) - The player's model scale across the Z axis.
+- SpawnOffsetX (optional) - The player's spawn offset relative to the X axis.
+- SpawnOffsetY (optional) - The player's spawn offset relative to the Y axis.
+- SpawnOffsetZ (optional) - The player's spawn offset relative to the Z axis.
 
 
 # Editing subclass options - spawns
