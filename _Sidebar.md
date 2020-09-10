@@ -1,8 +1,9 @@
 - [Home](https://github.com/steven4547466/AdvancedSubclassing/wiki)
 - [Getting Started](https://github.com/steven4547466/AdvancedSubclassing/wiki/Getting-Started)
+- [Remote Admin Commands](https://github.com/steven4547466/AdvancedSubclassing/wiki/Remote-Admin-Commands)
 - Types
   - [AbilityTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/AbilityTypes)
   - [ItemTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/ItemTypes)
   - [RoomTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/RoomTypes)
   - [RoleTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/RoleTypes)
-- [Colors](https://github.com/steven4547466/AdvancedSubclassing/wiki/Colors)
+  - [Colors](https://github.com/steven4547466/AdvancedSubclassing/wiki/Colors)
