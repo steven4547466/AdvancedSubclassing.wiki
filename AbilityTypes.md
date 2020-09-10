@@ -22,5 +22,11 @@
 - NoSCPDamage - Disables damage from playable SCPs.
 - NoHumanDamage - Disables damage from any human.
 - InfiniteAmmo - Gives the player infinite ammo.
+- Nimble - Adds the chance to not take damage, when you otherwise would have.
+  - This ability has an additional float option called `NimbleChance`, it is optional and its default value is 15.
+- Necromancy (cooldown) - Gives the player the ability to revive dead people from any team and they can hurt anyone but you.
+  - This ability is a command. Type `.necro` into your console while looking at a dead body to activate. You can bind this to a key by typing `cmdbind <key> .necro` into your console.
+- FlashImmune - Makes the player immune to flashbangs, but blurs their vision and slows them.
+- GrenadeImmune - Makes the player immune to frag grenades, but heavily blurs their vision and slows them.
 
 Please suggest abilities to me on discord or in an issue!
