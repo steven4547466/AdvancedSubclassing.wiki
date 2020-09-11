@@ -47,7 +47,8 @@ Subclass:
   # The list of subclass spawn items. Please see the github wiki for more info.
   classes_options_spawn_items:
     ExampleClass:
-      GunCOM15: 100
+      0:
+        GunCOM15: 100
   # The list of subclass ammo on spawn. Please see the github wiki for more info.
   classes_options_ammo_on_spawn:
     ExampleClass:
