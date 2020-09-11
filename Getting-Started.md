@@ -125,6 +125,8 @@ These are the items the class will spawn with, this will override the default sp
     GrenadeFrag: 75
 ```
 
+The value after the item is the chance to get that item **individually**.
+
 This value is a dictionary, it may be empty, if that's the case the value is `Elite MTF: {}`
 
 # Editing subclass options - ammo
