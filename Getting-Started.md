@@ -119,10 +119,10 @@ These are the items the class will spawn with, this will override the default sp
 ```yml
   classes_options_spawn_items:
     Elite MTF:
-    KeycardO5: 100
-    GunE11SR: 100
-    Flashlight: 50
-    GrenadeFrag: 75
+      KeycardO5: 100
+      GunE11SR: 100
+      Flashlight: 50
+      GrenadeFrag: 75
 ```
 
 The value after the item is the chance to get that item **individually**.
