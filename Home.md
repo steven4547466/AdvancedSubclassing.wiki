@@ -10,9 +10,12 @@ Subclass:
   is_enabled: true
   # Enable debug logs?
   debug: false
+  # Makes chance to get classes additive instead of individual.
+  additive_chance: false
   # The list of subclasses. Please see the github wiki for more info.
   classes:
-    ExampleClass: ClassD
+    ExampleClass:
+    - ClassD
   # The list of subclass string options. Please see the github wiki for more info.
   classes_options_strings:
     ExampleClass:
@@ -44,7 +47,7 @@ Subclass:
   # The list of subclass spawn items. Please see the github wiki for more info.
   classes_options_spawn_items:
     ExampleClass:
-    - GunCOM15
+      GunCOM15: 100
   # The list of subclass ammo on spawn. Please see the github wiki for more info.
   classes_options_ammo_on_spawn:
     ExampleClass:
@@ -71,5 +74,4 @@ Subclass:
   # The list of effects this player has on spawn. Please see the wiki for more info.
   on_spawn_effects:
     ExampleClass: []
-
 ```
