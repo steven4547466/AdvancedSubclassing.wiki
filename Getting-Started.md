@@ -161,6 +161,19 @@ You can set custom cooldowns for abilities that have cooldowns, currently only 2
 
 This value is a map of floats, you may use decimals. It may be empty, if that's the case, the value should be `Elite MTF: {}`. This list should contain all abilites that could have cooldowns that the class has, even if you set them to 0.
 
+# Editing subclass options - advanced friendly fire rules
+With this list, you can give a subclass a list of other subclasses they can friendly fire upon.
+```yml
+  advanced_ff_rules:
+    Elite MTF:
+    - Other MTF Class
+```
+
+This value is a list of strings (which are other subclass names). It may be empty, if that's the case, the value should be `Elite MTF: []`.
+
+# Others
+There are other config options not explained here, see [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-hit-effects) for information about on hit effects, and [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-spawn-effects) for information about on spawn effects.
+
 # Final words
 
 Please take time to think of abilities I can add. The more customization, the better!
