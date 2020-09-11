@@ -58,8 +58,8 @@ Here's what each option does:
 - HasFriendlyFire - Enables friendly fire for this subclass, useful for traitorous subclasses, when a player with this option shoots a person on their team, everyone may shoot them regardless of `DisregardTakesFF` and `TakesFriendlyFire`.
 - DisregardTakesFF - Disregards the value beneath it and uses the server default for friendly fire.
 - TakesFriendlyFire - Whether players on the same team of this subclass may shoot the player and may not be shot back.
-- `OnlyAffectsSpawnWave` (optional) - If set to true, the subclass can only be given to a spawn wave. Defaults to false.
-- `AffectsSpawnWave` (optional) - If set to true, the subclass can be given to both individuals and spawn waves. Defaults to false.
+- OnlyAffectsSpawnWave (optional) - If set to true, the subclass can only be given to a spawn wave. Defaults to false.
+- AffectsSpawnWave (optional) - If set to true, the subclass can be given to both individuals and spawn waves. Defaults to false.
 
 # Editing subclass options - integers
 These are normally base stats of the class. It looks like this, all values must be present, even if they are 0, use -1 for default.
