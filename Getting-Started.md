@@ -1,16 +1,21 @@
 The config may seem really daunting at first. But if you keep it organized (it will get really big regardless of how you organize), you'll be able to find your way around everything easily.
 
 # Debugging
-If you believe you've encountered an issue, there is a `Debug` option that is set to false by default, toggle this on for some more information.
+If you believe you've encountered an issue, there is a `debug` option that is set to false by default, toggle this on for some more information.
+
+# Additive chance
+Maybe you don't want each chance to be individually calculated, this option allows you to make chances for classes additive. This affects all classes. The option is called `additive_chance`, it's false by default.
+  - This basically means that if you have a subclass with a 50% chance and another with 50% chance that affect the same role, you're bound to get one or the other.
 
 # Making a subclass
 Making a subclass is really easy, under `classes:` you're going to write `Name of class: Role to apply to`, please make sure you're using a decent text editor (or a yml editor, preferably). For example, if I wanted a class called "Elite MTF" and apply it to NTFCommander, it'd look like this:
 ```yml
   classes:
-    Elite MTF: NtfCommander
+    Elite MTF: 
+    - NtfCommander
 ```
 
-While everything before the colon (`:`) is up to you, what comes after it is what's called a RoleType, you can find a list of RoleTypes [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/RoleTypes). This is the role that players need to be to get this subclass.
+While everything before the colon (`:`) is up to you, what comes after is a list of what is called a RoleType, you can find a list of RoleTypes [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/RoleTypes). This is the role(s) that players can be to get this subclass.
 
 Once you do this, you **must** complete the following steps or the plugin will error somewhere.
 
@@ -110,17 +115,17 @@ For a list of RoomTypes, go [here](https://github.com/steven4547466/AdvancedSubc
 This value is a list, there must be at least one value in this list.
 
 # Editing subclass options - spawn items
-These are the items the class will spawn with, this will override the default spawn items. To use the default, the list should contain one value, and that value must be `None`. This is a list of [ItemTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/ItemTypes).
+These are the items the class will spawn with, this will override the default spawn items. To use the default, the dictionary should contain one value, and that value must be `None: 0` (can be any number, just `None` is important). This is a dictionary (key/value pair) of [ItemTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/ItemTypes) to float (decimal numbers).
 ```yml
   classes_options_spawn_items:
     Elite MTF:
-    - KeycardO5
-    - GunE11SR
-    - Flashlight
-    - GrenadeFrag
+    KeycardO5: 100
+    GunE11SR: 100
+    Flashlight: 50
+    GrenadeFrag: 75
 ```
 
-This value is a list, it may be empty, if that's the case the value is `Elite MTF: []`
+This value is a dictionary, it may be empty, if that's the case the value is `Elite MTF: {}`
 
 # Editing subclass options - ammo
 You can edit the default values of how must ammo a player has. This is a list that **must** contain the following 3 items. Use -1 for default.
