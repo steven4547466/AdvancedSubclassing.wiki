@@ -30,5 +30,7 @@
 - GrenadeImmune - Makes the player immune to frag grenades, but heavily blurs their vision and slows them.
 - CantBeSacraficed - Prevents the player from going into the femur breaker.
 - CantActivateFemurBreaker - Prevents the player from activating the femur breaker.
+- LifeSteal ability - Lets the player heal based on damage dealt.
+  - This ability has an additional optional float option called `LiftStealPercent` where the value provided is the percent of health they heal based on the amount of damage they did. The default value is 2. 
 
 Please suggest abilities to me on discord or in an issue!
