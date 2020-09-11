@@ -142,7 +142,7 @@ You can edit the default values of how must ammo a player has. This is a list th
 These are the 3 ammo types in the game and they must be present, you can use -1 for the default value.
 
 # Editing subclass options - abilities
-This is where the cooler custom stuff comes in. This is a list, it may be empty.
+This is where the cooler custom stuff comes in. This is a list, it may be empty. Not all abilities are good, but they all add new things to the game.
 ```yml
   classes_options_abilities:
     Elite MTF:
