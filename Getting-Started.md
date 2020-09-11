@@ -115,17 +115,26 @@ For a list of RoomTypes, go [here](https://github.com/steven4547466/AdvancedSubc
 This value is a list, there must be at least one value in this list.
 
 # Editing subclass options - spawn items
-These are the items the class will spawn with, this will override the default spawn items. To use the default, the dictionary should contain one value, and that value must be `None: 0` (can be any number, just `None` is important). This is a dictionary (key/value pair) of [ItemTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/ItemTypes) to float (decimal numbers).
+These are the items the class will spawn with, this will override the default spawn items. To use the default, this should be empty (`Elite MTF: {}`). This is a dictionary (key/value pair) of integers (non-decimal numbers) to another dictionary of [ItemTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/ItemTypes) to floats (decimal numbers).
 ```yml
   classes_options_spawn_items:
     Elite MTF:
-      KeycardO5: 100
-      GunE11SR: 100
-      Flashlight: 50
-      GrenadeFrag: 75
+      0:
+        KeycardO5: 100
+      1:
+        GunE11SR: 100
+      2:
+        Flashlight: 50
+      3:
+        GrenadeFrag: 75
 ```
 
-The value after the item is the chance to get that item **individually**.
+The value after the item is the chance to get that item **individually**. The number that the items are in (in this case 0, 1, 2, or 3) can technically be anything as it's just there to separate slots (but it doesn't put it in any specific slot). This was changed in order to allow duplicate items in the inventory. Any items past the 8th number will be disregarded as there's no where for the item to go. If you want the player to spawn with nothing, the easiest setup would be 
+```yml
+    0:
+      None: 100
+```
+"None" means nothing would be added, but because the dictionary isn't empty it still clears the player's inventory.
 
 This value is a dictionary, it may be empty, if that's the case the value is `Elite MTF: {}`
 
