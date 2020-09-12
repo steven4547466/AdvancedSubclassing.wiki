@@ -180,6 +180,25 @@ With this list, you can give a subclass a list of other subclasses they can frie
 
 This value is a list of strings (which are other subclass names). It may be empty, if that's the case, the value should be `Elite MTF: []`.
 
+# Editing subclass options - roles that can't damage
+This is essentially a list of roles that are unable to damage the subclass regardless of team. This is completely optional, your subclass does not need to be present here.
+```yml
+  roles_that_cant_damage:
+    Elite MTF:
+    - ChaosInsurgency
+```
+
+If you want it to me empty, you can use `Elite MTF: []` or just not include your class here. This has nothing to do with friendly fire, it's quite the opposite. This allows you to make spy classes where the normal classes can't fire on this particular subclass. If you're doing something like this, you may also want to edit the "EndsRoundWith" option (explained below).
+
+## Editing subclass options - ends round with
+This is the [Team](https://github.com/steven4547466/AdvancedSubclassing/wiki/Teams) that players with this class can end the game with.
+```yml
+  ends_round_with:
+    Elite MTF: CHI
+```
+
+This will lock the round if anyone is alive with a subclass that does not win with their normal team.
+
 # Others
 There are other config options not explained here, see [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-hit-effects) for information about on hit effects, and [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-spawn-effects) for information about on spawn effects.
 
