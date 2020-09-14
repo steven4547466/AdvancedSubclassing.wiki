@@ -75,4 +75,11 @@ Subclass:
   # The list of effects this player has on spawn. Please see the wiki for more info.
   on_spawn_effects:
     ExampleClass: []
+  # The list of RoleTypes that can't damage anyone with the class. Please see the wiki for more info.
+  roles_that_cant_damage:
+    ExampleClass:
+    - FacilityGuard
+  # The team that this class can end the round with. Please see the wiki for more info.
+  ends_round_with:
+    ExampleClass: MTF
 ```
