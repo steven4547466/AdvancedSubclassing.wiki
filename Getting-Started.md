@@ -197,7 +197,7 @@ This is the [Team](https://github.com/steven4547466/AdvancedSubclassing/wiki/Tea
     Elite MTF: CHI
 ```
 
-This will lock the round if anyone is alive with a subclass that does not win with their normal team.
+This will change the player's role if they would be the last person alive for their real team.
 
 # Others
 There are other config options not explained here, see [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-hit-effects) for information about on hit effects, and [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-spawn-effects) for information about on spawn effects.
