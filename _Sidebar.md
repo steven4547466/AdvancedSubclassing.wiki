@@ -8,5 +8,6 @@
   - [ItemTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/ItemTypes)
   - [RoomTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/RoomTypes)
   - [RoleTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/RoleTypes)
+  - [Teams](https://github.com/steven4547466/AdvancedSubclassing/wiki/Teams)
   - [Effects](https://github.com/steven4547466/AdvancedSubclassing/wiki/Effects)
   - [Colors](https://github.com/steven4547466/AdvancedSubclassing/wiki/Colors)
