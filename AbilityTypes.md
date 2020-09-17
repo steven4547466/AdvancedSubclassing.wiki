@@ -32,5 +32,10 @@
 - CantActivateFemurBreaker - Prevents the player from activating the femur breaker.
 - LifeSteal - Lets the player heal based on damage dealt.
   - This ability has an additional optional float option called `LiftStealPercent` where the value provided is the percent of health they heal based on the amount of damage they did. The default value is 2. 
+- Zombie106 (106 specific) - Instead of dying in the pocket dimension, players are turned into zombies and teleported to a random room in the Heavy Containment Zone
+  - This ability has an additional optional int option called `Zombie106Health` which defines how much health the player gets on spawn when failing an escape.
+- FlashOnCommand (cooldown) - Drops a flash on the player that ignites in 300 milliseconds, acts as if the player threw the flash.
+  - This ability is a command. Type `.flash` into your console to activate. You can bind this to a key by typing `cmdbind <key> .flash` into your console.
+
 
 Please suggest abilities to me on discord or in an issue!
