@@ -264,6 +264,10 @@ roles_that_cant_damage:
 - ChaosInsurgency
 
 ends_round_with: RIP
+
+on_hit_effects: []
+
+on_spawn_effects: []
 ```
 
 # Final words
