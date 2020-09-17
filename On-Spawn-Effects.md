@@ -5,13 +5,10 @@ On spawn effects add 2 float options, 1 of them is optional. There's the `OnSpaw
 
 Example:
 ```yml
-  classes_options_float:
-    ExampleClass:
-      ... (not shown)
-      OnSpawnBleedingChance: 100
-      OnSpawnBleedingDuration: 10
+float_options:
+  OnSpawnBleedingChance: 100
+  OnSpawnBleedingDuration: 10
 
-  on_spawn_effects:
-    ExampleClass:
-    - Bleeding
+on_spawn_effects:
+- Bleeding
 ```
