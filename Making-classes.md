@@ -13,11 +13,13 @@ Maybe you don't want each chance to be individually calculated, this option allo
 This is the amount of time, in seconds, the got class broadcast message will remain. You can still override it with specific classes.
 
 # Making a subclass
-Making a subclass is really easy, and as of pre017, it got way easier. If you wanted to make a class called "Elite MTF" and give it to the NTF Commander, first you'll want to make a new `yml` file (I suggest opening up the folder with a code editor like `visual studio code` that provides syntax highlighting and easier file making) and place it in the folder of your choice, explained next. When you run the plugin on a specific server, it will generate 3 folders if it's brand new. First it'll generate a folder called `Subclasses` in `EXILED/Configs` and inside of it, it will create 2 more folders. One called `global` (global classes that apply to all servers) and a folder with the server's port as the name like this:
+Making a subclass is really easy, and as of pre017, it got way easier. If you wanted to make a class called "Elite MTF" and give it to the NTF Commander, first you'll want to make a new `yml` file (I suggest opening up the folder with a code editor like `visual studio code` that provides syntax highlighting and easier file making) and place it in the folder of your choice, explained next. 
+
+When you run the plugin on a specific server, it will generate 3 folders if it's brand new. First it'll generate a folder called `Subclasses` in `EXILED/Configs` and inside of it, it will create 2 more folders. One called `global` (global classes that apply to all servers) and a folder with the server's port as the name like this:
  
 ![file hierarchy](https://oliy.is-just-a.dev/efwk1a_6019.png)
 
-If you want this class to only apply a specific server, make this file in that folder. If you want it to apply to all servers, put the file in the `global` folder.
+If you want this class to only apply a specific server, make this file in the folder with the port of the server you want it to apply to. If you want it to apply to all servers, put the file in the `global` folder.
 
 Back to actually making the class, if you want to make a class called "Elite MTF" and give it to the role NtfCommander, you'll add this to the file:
 
@@ -202,6 +204,67 @@ This will change the player's role if they would be the last person alive for th
 
 # Others
 There are other config options not explained here, see [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-hit-effects) for information about on hit effects, and [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-spawn-effects) for information about on spawn effects.
+
+# Final config:
+File name: `Elite MTF.yml`
+```yml
+name: Elite MTF
+
+affects_roles:
+- NtfCommander
+
+string_options:
+  GotClassMessage: You are an Elite MTF Commander. You have increased health.
+  AbilityCooldownMessage: Your {ability} ability is on cooldown for {seconds} seconds!
+
+boolean_options:
+  Enabled: true
+  DisregardHasFF: false
+  HasFriendlyFire: false
+  DisregardTakesFF: false
+  TakesFriendlyFire: false
+
+integer_options:
+  MaxHealth: 300
+  HealthOnSpawn: 300
+  MaxArmor: -1
+  ArmorOnSpawn: -1
+
+float_options:
+  ChanceToGet: 30
+
+spawn_locations:
+- Unknown
+
+spawn_items:
+  0:
+    KeycardO5: 100
+  1:
+    GunE11SR: 100
+  2:
+    Flashlight: 50
+  3:
+    GrenadeFrag: 75
+
+spawn_ammo:
+  Nato556: 500
+  Nato762: 500
+  Nato9: 500
+
+abilities:
+- InvisibleUntilInteract
+
+ability_cooldowns:
+  InvisibleUntilInteract: 5
+
+advanced_ff_rules:
+- Other MTF Class
+
+roles_that_cant_damage:
+- ChaosInsurgency
+
+ends_round_with: RIP
+```
 
 # Final words
 
