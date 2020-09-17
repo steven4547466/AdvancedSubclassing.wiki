@@ -11,3 +11,5 @@
   - [Teams](https://github.com/steven4547466/AdvancedSubclassing/wiki/Teams)
   - [Effects](https://github.com/steven4547466/AdvancedSubclassing/wiki/Effects)
   - [Colors](https://github.com/steven4547466/AdvancedSubclassing/wiki/Colors)
+
+- [Porting to Pre017](https://github.com/steven4547466/AdvancedSubclassing/wiki/Porting-to-Pre017--configuration)
