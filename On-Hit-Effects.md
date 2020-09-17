@@ -5,13 +5,11 @@ On hit effects add 2 float options, 1 of them is optional. There's the `OnHit<EF
 
 Example:
 ```yml
-  classes_options_float:
-    ExampleClass:
-      ... (not shown)
-      OnHitBleedingChance: 100
-      OnHitBleedingDuration: 10
+float_options:
+  ... (not shown)
+  OnHitBleedingChance: 100
+  OnHitBleedingDuration: 10
 
-  on_hit_effects:
-    ExampleClass:
-    - Bleeding
+on_hit_effects:
+- Bleeding
 ```
