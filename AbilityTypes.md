@@ -21,7 +21,7 @@
 - NoSCP207Damage - Disables damage from SCP-207.
 - NoSCPDamage - Disables damage from playable SCPs.
 - NoHumanDamage - Disables damage from any human.
-- InfiniteAmmo - Gives the player infinite ammo.
+- InfiniteAmmo - Gives the player infinite ammo in reserve.
 - Nimble - Adds the chance to not take damage, when you otherwise would have.
   - This ability has an additional float option called `NimbleChance`, it is optional and its default value is 15.
 - Necromancy (cooldown) - Gives the player the ability to revive dead people from any team and they can hurt anyone but you.
