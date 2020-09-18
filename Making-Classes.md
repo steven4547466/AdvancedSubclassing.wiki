@@ -194,13 +194,21 @@ roles_that_cant_damage:
 
 If you want it to be empty, you can use `roles_that_cant_damage: []` or just not include it. This has nothing to do with friendly fire, it's quite the opposite. This allows you to make spy classes where the normal classes can't fire on this particular subclass. If you're doing something like this, you may also want to edit the "EndsRoundWith" option (explained below).
 
-## Editing subclass options - ends round with
+# Editing subclass options - ends round with
 This is the [Team](https://github.com/steven4547466/AdvancedSubclassing/wiki/Teams) that players with this class can end the game with.
 ```yml
 ends_round_with: RIP
 ```
 
 This will change the player's role if they would be the last person alive for their real team, or their team would win if they were the role. `RIP` means the default team.
+
+# Editing subclass options - spawns as
+Spawns as is an optional config variable. It defines what [role](https://github.com/steven4547466/AdvancedSubclassing/wiki/RoleTypes) the class will spawn as. `None` is the default meaning they spawn as the role they were going to.
+```yml
+spawns_as: None
+```
+
+This will affect which team they end with if `ends_round_with` is set to `RIP`, or is not included so it automatically uses the default.
 
 # Others
 There are other config options not explained here, see [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-hit-effects) for information about on hit effects, and [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-spawn-effects) for information about on spawn effects.
@@ -268,6 +276,8 @@ ends_round_with: RIP
 on_hit_effects: []
 
 on_spawn_effects: []
+
+spawns_as: None
 ```
 
 # Final words
