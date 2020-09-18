@@ -24,7 +24,7 @@ affects_roles:
 - ClassD
 
 string_options:
-  GotClassMessage: You are an ExampleClass, this is an example.
+  GotClassMessage: You are an ExampleClass, this is an example test.
   AbilityCooldownMessage: Your {ability} ability is on cooldown for {seconds} seconds!
 
 boolean_options:
@@ -77,4 +77,6 @@ roles_that_cant_damage:
 - ClassD
 
 ends_round_with: RIP
+
+spawns_as: Scientist
 ```
