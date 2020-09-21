@@ -1,4 +1,4 @@
-The API adds a way to easily interact with the plugin from your own plugins. Although most stuff is public anyways, this makes it a lot easier.
+The API adds a way to easily interact with the plugin from your own plugins. Although most stuff is public anyways, this makes it a lot easier. This should be accessible via `Subclass.API`.
 
 - GiveClass(Player, SubClass) -> bool
   - Gives a player a subclass if they don't have one and are the proper role.
