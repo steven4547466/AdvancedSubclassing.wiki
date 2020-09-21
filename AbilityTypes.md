@@ -42,4 +42,6 @@
   - This ability is a command. Type `.invis` into your console to activate. You can bind this to a key by typing `cmdbind <key> .invis` into your console.
   - This ability has an additional float option called `InvisibleOnCommandDuration` which defines the time they are invisible for. **Note:** The cooldown starts as soon as they run the command, not when it ends.
 
+Abilities with `(cooldown)` mean they have a cooldown and must be required in the ability cooldowns, even if you set it to 0.
+
 Please suggest abilities to me on discord or in an issue!
