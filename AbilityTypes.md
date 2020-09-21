@@ -36,6 +36,10 @@
   - This ability has an additional optional int option called `Zombie106Health` which defines how much health the player gets on spawn when failing an escape.
 - FlashOnCommand (cooldown) - Drops a flash on the player that ignites in 300 milliseconds, acts as if the player threw the flash.
   - This ability is a command. Type `.flash` into your console to activate. You can bind this to a key by typing `cmdbind <key> .flash` into your console.
-
+- ExplodeOnDeath - Drops a frag grenade on the player after they die that will explode after a configurable time (defaulting to 2 seconds).
+  - This ability has an additional float option called `ExplodeOnDeathFuseTimer` which defines the time it takes for the grenade to explode.
+- InvisibleOnCommand (cooldown) - Makes the player invisible when they type `.invis` into the console, lasts a configurable amount of time defaulting to 30 seconds.
+  - This ability is a command. Type `.invis` into your console to activate. You can bind this to a key by typing `cmdbind <key> .invis` into your console.
+  - This ability has an additional float option called `InvisibleOnCommandDuration` which defines the time they are invisible for. **Note:** The cooldown starts as soon as they run the command, not when it ends.
 
 Please suggest abilities to me on discord or in an issue!
