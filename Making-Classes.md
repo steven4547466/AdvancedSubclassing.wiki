@@ -111,6 +111,7 @@ float_options:
 - SpawnOffsetX (optional) - The player's spawn offset relative to the X axis.
 - SpawnOffsetY (optional) - The player's spawn offset relative to the Y axis.
 - SpawnOffsetZ (optional) - The player's spawn offset relative to the Z axis.
+- OnHitDamageMultiplier (optional) - The damage multiple this player has. A value of `2` will double their damage.
 
 
 # Editing subclass options - spawns
