@@ -31,7 +31,7 @@
 - CantBeSacraficed - Prevents the player from going into the femur breaker.
 - CantActivateFemurBreaker - Prevents the player from activating the femur breaker.
 - LifeSteal - Lets the player heal based on damage dealt.
-  - This ability has an additional optional float option called `LiftStealPercent` where the value provided is the percent of health they heal based on the amount of damage they did. The default value is 2. 
+  - This ability has an additional optional float option called `LifeStealPercent` where the value provided is the percent of health they heal based on the amount of damage they did. The default value is 2. 
 - Zombie106 (106 specific) - Instead of dying in the pocket dimension, players are turned into zombies and teleported to a random room in the Heavy Containment Zone
   - This ability has an additional optional int option called `Zombie106Health` which defines how much health the player gets on spawn when failing an escape.
 - FlashOnCommand (cooldown) - Drops a flash on the player that ignites in 300 milliseconds, acts as if the player threw the flash.
