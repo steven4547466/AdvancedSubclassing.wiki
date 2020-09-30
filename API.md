@@ -11,6 +11,22 @@ The API adds a way to easily interact with the plugin from your own plugins. Alt
 - GetClasses() -> Dictionary<string, SubClass>
   - Returns a dictionary of subclasses mapped to their names.
 
+- EnableAllClasses() -> void
+  - Enables all loaded subclasses (Only subclasses that are enabled in their config are loaded).
+
+- DisableAllClasses() -> void
+  - Disables all loaded subclasses.
+
+- EnableClass(SubClass) -> bool
+  - Enables the subclass, returns `true` if it was successfully enabled, false otherwise.
+  - Overload: EnableClass(String)
+    - Enables the subclass with the name provided.
+
+- DisableClass(SubClass) -> bool
+  - Disables the subclass, returns `true` if it was successfully disabled, false otherwise.
+  - Overload: DisableClass(String)
+    - Disables the subclass with the name provided.
+
 - GetPlayersWithSubclasses() -> Dictionary<Player, SubClass>
   - Returns a dictionary of subclasses mapped to the player that has them.
 
@@ -35,5 +51,5 @@ The API adds a way to easily interact with the plugin from your own plugins. Alt
 - AbilityOnCooldown(Player, AbilityType) -> bool?
   - Returns `true` if the ability is on cooldown, `false` if it isn't or `null` if the player doesn't have a subclass.
 
-- TimeLeftOnCooldown(Player, AbilityType) -> float>
+- TimeLeftOnCooldown(Player, AbilityType) -> float?
   - Returns the time left on the cooldown of the provided ability for the player, or `null` if they don't have a subclass.
