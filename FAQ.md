@@ -32,4 +32,5 @@ some_dictionary:
 
 ***
 
-
+- Q: Subclasses aren't spawning where I want them to!
+  - A: This is most likely because the place you're attempting to spawn the players at is out of the map. Some rooms have their positions set outside of the map. It's very frustrating, but because the map always changes, I haven't found a good way to get correct offsets for all rooms based on the map.
