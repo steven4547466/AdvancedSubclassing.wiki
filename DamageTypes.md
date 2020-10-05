@@ -1,0 +1,28 @@
+- Asphyxiation
+- Bleeding
+- Com15
+- Contain
+- Decont - (decontamination)
+- E11StandardRifle
+- Falldown
+- Grenade
+- Logicer
+- Lure - (femur breaker)
+- MicroHid
+- Mp7
+- None
+- Nuke
+- P90
+- Pocket
+- Poison
+- RagdollLess
+- Recontainment
+- Scp049
+- Scp0492
+- Scp096
+- Scp106
+- Scp173
+- Scp207
+- Scp939
+- Tesla
+- Usp
