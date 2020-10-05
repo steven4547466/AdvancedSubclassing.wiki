@@ -1,3 +1,6 @@
+Active abilities (ones that you need to use commands for, or require the user to do something, e.g. PryGates) has optional `MaxUses`. All of them are int options. They all follow the format `AbilityMaxUses`. For example, you can put this in int option to limit the amount of times a user can pry a gate:
+`PryGatesMaxUses: 5`
+
 - PryGates (cooldown) - Gives the player the ability to pry open gates.
 - GodMode - Gives the player god mode.
 - InvisibleUntilInteract (cooldown) - Turns the player invisible until they interact with something, it comes back after the cooldown.
@@ -36,11 +39,15 @@
   - This ability has an additional optional int option called `Zombie106Health` which defines how much health the player gets on spawn when failing an escape.
 - FlashOnCommand (cooldown) - Drops a flash on the player that ignites in 300 milliseconds, acts as if the player threw the flash.
   - This ability is a command. Type `.flash` into your console to activate. You can bind this to a key by typing `cmdbind <key> .flash` into your console.
+  - This ability has an additional float option called `FlashOnCommandFuseTimer` which is the fuse time (in seconds) of the flashbang. The default fuse timer is `0.3`, or 300 milliseconds.
 - ExplodeOnDeath - Drops a frag grenade on the player after they die that will explode after a configurable time (defaulting to 2 seconds).
   - This ability has an additional float option called `ExplodeOnDeathFuseTimer` which defines the time it takes for the grenade to explode.
 - InvisibleOnCommand (cooldown) - Makes the player invisible when they type `.invis` into the console, lasts a configurable amount of time defaulting to 30 seconds.
   - This ability is a command. Type `.invis` into your console to activate. You can bind this to a key by typing `cmdbind <key> .invis` into your console.
   - This ability has an additional float option called `InvisibleOnCommandDuration` which defines the time they are invisible for. **Note:** The cooldown starts as soon as they run the command, not when it ends.
+- Disguise (cooldown) - Turns the player into the role of the most people around them for a specified amount of time.
+  - This ability is a command. Type `.disguise` into your attempt to activate. You can bind this to a key by typing `cmdbind <key> .disguise` into your console.
+  - This ability has a **required** float option called `DisguiseDuration` that is the duration (in seconds) disguise will last for. The cooldown starts as soon as the disguise command is ran, not after it's over.
 
 Abilities with `(cooldown)` mean they have a cooldown and must be required in the ability cooldowns, even if you set it to 0.
 
