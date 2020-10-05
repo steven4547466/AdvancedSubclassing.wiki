@@ -72,8 +72,9 @@ Here's what each option does:
 - HasFriendlyFire - Enables friendly fire for this subclass, useful for traitorous subclasses, when a player with this option shoots a person on their team, everyone may shoot them regardless of `DisregardTakesFF` and `TakesFriendlyFire`.
 - DisregardTakesFF - Disregards the value beneath it and uses the server default for friendly fire.
 - TakesFriendlyFire - Whether players on the same team of this subclass may shoot the player and may not be shot back.
-- OnlyAffectsSpawnWave (optional) - If set to true, the subclass can only be given to a spawn wave. Defaults to false.
-- AffectsSpawnWave (optional) - If set to true, the subclass can be given to both individuals and spawn waves. Defaults to false.
+- OnlyAffectsSpawnWave (optional) - If set to `true`, the subclass can only be given to a spawn wave. Defaults to `false`.
+- AffectsSpawnWave (optional) - If set to `true`, the subclass can be given to both individuals and spawn waves. Defaults to `false`.
+- GivenOnEscape (optional) - If set to `false`, the subclass will not be given to players after escaping. Defaults to `true`.
 
 # Editing subclass options - integers
 These are normally base stats of the class. It looks like this, all values must be present, even if they are 0, use -1 for default.
@@ -92,6 +93,7 @@ As stated above, you must have every value, use -1 for the default value.
 - MaxArmor - The max amount of armor the class has.
 - ArmorOnSpawn - The armor the class has on spawn.
 - MaxAlive (optional) - The max number of people that can have this class at any given moment - disregarding spawn waves.
+- MaxSpawnPerRound (optional) - The max number of times this class can spawn per round. If this class is affecting a spawn wave, it is counted as `1`. Defaults to an no max.
 
 Armor is a value that decreases over the course of the game, unless given the ability that stops it from doing so.
 
@@ -209,10 +211,18 @@ Spawns as is an optional config variable. It defines what [role](https://github.
 spawns_as: None
 ```
 
-This will affect which team they end with if `ends_round_with` is set to `RIP`, or is not included so it automatically uses the default.
+# Editing subclass options - escapes as
+Escapes as is an optional config option. These define what [role](https://github.com/steven4547466/AdvancedSubclassing/wiki/RoleTypes) the class becomes upon escaping. There are options for cuffed and not cuffed.
+```yml
+escapes_as:
+  cuffed: NtfScientist
+  not_cuffed: ChaosInsurgency
+```
+
+If this is set to `None`, or is not provided, it will use the default. **This does not work on classes that cannot escape.**
 
 # Others
-There are other config options not explained here, see [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-hit-effects) for information about on hit effects, and [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-spawn-effects) for information about on spawn effects.
+There are other config options not explained here, see [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-hit-effects) for information about on hit effects, [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-spawn-effects) for information about on spawn effects, and [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-damaged-effects) for information about on damaged effects.
 
 # Final config:
 File name: `Elite MTF.yml`
