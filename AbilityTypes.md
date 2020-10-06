@@ -1,5 +1,5 @@
 Active abilities (ones that you need to use commands for, or require the user to do something, e.g. PryGates) has optional `MaxUses`. All of them are int options. They all follow the format `AbilityMaxUses`. For example, you can put this in int option to limit the amount of times a user can pry a gate:
-`PryGatesMaxUses: 5`
+`PryGatesMaxUses: 5`. When using this, you must have `OutOfAbilityUses` in your string options, `{ability}` is replaced with the ability name.
 
 - PryGates (cooldown) - Gives the player the ability to pry open gates.
 - GodMode - Gives the player god mode.
