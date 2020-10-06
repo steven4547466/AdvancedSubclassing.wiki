@@ -50,6 +50,7 @@ string_options:
 - Badge (optional) - A badge for the player.
 - BadgeColor (optional) - The color of the badge. See [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/Colors) for a list of acceptable colors.
 - CassieMessage (optional) - A message that will be announced by CASSIE when this subclass spawns. This list does not repeat. See [here](https://steamcommunity.com/sharedfiles/filedetails/?id=1577299753) for a list of words and phrases CASSIE can say.
+- OutOfAbilityUses (optional) - The message people see when they run out of ability uses for any ability. `{ability}` is replaced with the ability name. This is **required** when you have any abilities with max uses.
 
 You can put whatever you want in them, but you must have values for the options not labeled "optional" Though, if you have no abilities, you don't really need `AbilityCooldownMessage`, but it's safe to have the default in there.
 
