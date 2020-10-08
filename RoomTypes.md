@@ -11,6 +11,8 @@
 - LczToilets
 - LczAirlock
 - Lcz173
+- Lcz173Armory
+- Lcz173Bottom
 - LczClassDSpawn
 - LczChkpB
 - LczGlassBox
