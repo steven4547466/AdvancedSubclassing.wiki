@@ -90,7 +90,7 @@ integer_options:
 As stated above, you must have every value, use -1 for the default value.
 
 - MaxHealth - Max health of the class.
-- HealthOnSpawn - The health the class spawns with.
+- HealthOnSpawn - The health the class spawns with (must be less than or equal to MaxHealth, if this value is greater than MaxHealth, MaxHealth will be this value).
 - MaxArmor - The max amount of armor the class has.
 - ArmorOnSpawn - The armor the class has on spawn.
 - MaxAlive (optional) - The max number of people that can have this class at any given moment - disregarding spawn waves.
