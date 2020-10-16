@@ -94,7 +94,7 @@ As stated above, you must have every value, use -1 for the default value.
 - MaxArmor - The max amount of armor the class has.
 - ArmorOnSpawn - The armor the class has on spawn.
 - MaxAlive (optional) - The max number of people that can have this class at any given moment - disregarding spawn waves.
-- MaxSpawnPerRound (optional) - The max number of times this class can spawn per round. If this class is affecting a spawn wave, it is counted as `1`. Defaults to an no max.
+- MaxSpawnPerRound (optional) - The max number of times this class can spawn per round. If this class is affecting a spawn wave, it is counted as `1`. Defaults to no max.
 
 Armor is a value that decreases over the course of the game, unless given the ability that stops it from doing so.
 
