@@ -36,6 +36,3 @@ some_dictionary:
   - A: This is most likely because the place you're attempting to spawn the players at is out of the map. Some rooms have their positions set outside of the map. It's very frustrating, but because the map always changes, I haven't found a good way to get correct offsets for all rooms based on the map.
 
 ***
-
-- Q: uAFK... support?
-  - A: This is a tricky subject, I looked into uAFK's code and found that it spawns the new player before killing the AFK one... Which would mean I'd have to delay my call by seeing if the player was afk. Even then, there is no guaranteed way to prove the player was afk because uAFK sets their AFK time to 0 when they get killed for being afk, which means they aren't afk (0 in this context means that the player recently moved). This would mean that there would be cases where players would be prevented from getting subclasses because someone that was walking around died and they spawned shortly after. If uAFK were to set a boolean tracker and killed the AFK player before spawning the new one, this would be easily possible, but for now, due to complications, it's out of the question.
