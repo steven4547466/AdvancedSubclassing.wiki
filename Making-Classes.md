@@ -108,6 +108,7 @@ float_options:
 ```
 
 - ChanceToGet - The chance to get this class, not calculated with other classes for the same role.
+- BroadcastTimer (optional) - The time the `GotClassMessage` lasts.
 - ScaleX (optional) - The player's model scale across the X axis.
 - ScaleY (optional) - The player's model scale across the Y axis.
 - ScaleZ (optional) - The player's model scale across the Z axis.
