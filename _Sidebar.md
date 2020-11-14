@@ -1,6 +1,7 @@
 - [Home](https://github.com/steven4547466/AdvancedSubclassing/wiki)
 - [FAQ](https://github.com/steven4547466/AdvancedSubclassing/wiki/FAQ)
 - [Making Classes](https://github.com/steven4547466/AdvancedSubclassing/wiki/Making-Classes)
+- [Spawn Parameters](https://github.com/steven4547466/AdvancedSubclassing/wiki/Spawn-Parameters)
 - [On Hit Effects](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-hit-effects)
 - [On Spawn Effects](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-spawn-effects)
 - [On Damaged Effects](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-damaged-effects)
