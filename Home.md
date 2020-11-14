@@ -41,9 +41,16 @@ name: Example Class
 affects_roles:
 - ClassD
 
+affects_users: {}
+
+any_permissions: {}
+
 string_options:
-  GotClassMessage: You are an ExampleClass, this is an example test.
+  GotClassMessage: You are an <color=red>ExampleClass</color>, this is an example test.
   AbilityCooldownMessage: Your {ability} ability is on cooldown for {seconds} seconds!
+  OutOfAbilityUses: Your {ability} is out of uses!
+  HelpMessage: Example help message.
+  Nickname: Test {name}
 
 boolean_options:
   Enabled: true
@@ -51,15 +58,18 @@ boolean_options:
   HasFriendlyFire: false
   DisregardTakesFF: false
   TakesFriendlyFire: false
+  GivenOnEscape: false
 
 integer_options:
-  MaxHealth: 100
-  HealthOnSpawn: 100
-  MaxArmor: 100
-  ArmorOnSpawn: 100
+  MaxHealth: 150
+  HealthOnSpawn: 150
+  MaxArmor: -1
+  ArmorOnSpawn: -1
 
 float_options:
   ChanceToGet: 100
+  VentDuration: 25
+  PowerSurgeRadius: 30
 
 spawn_locations:
 - Unknown
@@ -74,27 +84,27 @@ spawn_ammo:
   Nato9: -1
 
 abilities:
-- PryGates
-- InvisibleUntilInteract
-- Disable173Stop
-- FlashOnCommand
+- Vent
+- PowerSurge
 
-ability_cooldowns:
-  PryGates: 5
-  InvisibleUntilInteract: 5
-  FlashOnCommand: 5
+ability_cooldowns: 
+  Vent: 10
+  PowerSurge: 10
 
-advanced_ff_rules:
-- Test Class
+initial_ability_cooldowns: {}
+
+advanced_ff_rules: []
 
 on_hit_effects: []
 
-on_spawn_effects: []
-
 roles_that_cant_damage:
+- Scp049
+
+cant_damage:
 - ClassD
 
-ends_round_with: RIP
+on_spawn_effects: []
 
-spawns_as: Scientist
+spawn_parameters:
+  sc_Test1_Alive: 0
 ```
