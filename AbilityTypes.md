@@ -40,6 +40,9 @@ Active abilities (ones that you need to use commands for, or require the user to
 - FlashOnCommand (cooldown) - Drops a flash on the player that ignites in 300 milliseconds, acts as if the player threw the flash.
   - This ability is a command. Type `.flash` into your console to activate. You can bind this to a key by typing `cmdbind <key> .flash` into your console.
   - This ability has an additional float option called `FlashOnCommandFuseTimer` which is the fuse time (in seconds) of the flashbang. The default fuse timer is `0.3`, or 300 milliseconds.
+- GrenadeOnCommand (cooldown) - Drops a grenade on the player that ignites in 300 milliseconds, acts as if the player threw the grenade.
+  - This ability is a command. Type `.grenade` into your console to activate. You can bind this to a key by typing `cmdbind <key> .flash` into your console.
+  - This ability has an additional float option called `GrenadeOnCommandFuseTimer` which is the fuse time (in seconds) of the grenade. The default fuse timer is `0.3`, or 300 milliseconds.
 - ExplodeOnDeath - Drops a frag grenade on the player after they die that will explode after a configurable time (defaulting to 2 seconds).
   - This ability has an additional float option called `ExplodeOnDeathFuseTimer` which defines the time it takes for the grenade to explode.
 - InvisibleOnCommand (cooldown) - Makes the player invisible when they type `.invis` into the console, lasts a configurable amount of time defaulting to 30 seconds.
@@ -48,6 +51,55 @@ Active abilities (ones that you need to use commands for, or require the user to
 - Disguise (cooldown) - Turns the player into the role of the most people around them for a specified amount of time.
   - This ability is a command. Type `.disguise` into your attempt to activate. You can bind this to a key by typing `cmdbind <key> .disguise` into your console.
   - This ability has a **required** float option called `DisguiseDuration` that is the duration (in seconds) disguise will last for. The cooldown starts as soon as the disguise command is ran, not after it's over.
+- CantHeal - Disables the players ability to use medical items, be healed by a heal grenade, or be affected by a heal aura.
+- HealAura - A heal aura.
+  - This ability has 3 additional boolean options, and 3 float options, defined below (these go in boolean_options and float_options):
+    - Booleans:
+      - HealAuraAffectsSelf (true) - Whether the aura should affect the user emitting it.
+      - HealAuraAffectsAllies (true) - Whether the aura should affect allies.
+      - HealAuraAffectsEnemies (false) - Whether the aura should affect enemies.
+    - Floats:
+      - HealAuraHealthPerTick (5) - How much health is gained per tick.
+      - HealAuraRadius (4) - The radius of the heal aura.
+      - HealAuraTickRate (5) - The amount of seconds between each tick.
+- DamageAura - A damage aura.
+  - This ability has 3 additional boolean options, and 3 float options, defined below (these go in boolean_options and float_options):
+    - Booleans:
+      - DamageAuraAffectsSelf (false) - Whether the aura should affect the user emitting it.
+      - DamageAuraAffectsAllies (false) - Whether the aura should affect allies.
+      - DamageAuraAffectsEnemies (true) - Whether the aura should affect enemies.
+    - Floats:
+      - DamageAuraDamagePerTick (5) - How much health is taken per tick.
+      - DamageAuraRadius (4) - The radius of the damage aura.
+      - DamageAuraTickRate (5) - The amount of seconds between each tick.
+- Regeneration - Passive regen.
+  - Adds 3 float options: 
+    - `RegenerationHealthPerTick` (2) - The health regenerated per tick
+    - `RegenerationTickRate` (5) - The amount of seconds between each tick
+    - `RegenerationDisableDuration` (0) - The amount of time regen is disabled for after taking damage (not including this option will cause regen to never be disabled). This does not stack, If you get hurt many times, it will use the last time you were hurt plus the disabled duration until it begins to tick again.
+- Infect (cooldown, only works for 049-2) - Infect a player to rise as a zombie on death.
+  - Has 2 float options:
+    - `InfectChance` (25) - The chance of an infection.
+    - `InfectDelay` (10) - The time (in seconds) for the infected player to be respawned.
+- BackupCommand (cooldown) - Call for backup as MTF or Chaos. 
+  - Has 2 integer options:
+    - `BackupMinSpawn` (3) - The minimum number of spawns (given there are enough spectators).
+    - `BackupMaxSpawn` (7) - The maximum number of spawns (given there are enough spectators).
+- Vent (cooldown) - Go invisible and teleport through doors when interacting with them.
+  - This ability is a command, type `.vent` into the console to use it (or to disable it while using it)
+  - Has a cooldown (cooldown starts on command use, not when they end the vent)
+  - `VentDuration` (15) float option - The duration of the vent if not cancelled early
+- PowerSurge (cooldown)
+  - This ability is a command, type `.surge` into the console to use it
+  - Has a cooldown (cooldown starts on command use, not when the surge ends)
+  - Has 2 float options:
+    - `PowerSurgeRadius` (30) - The radius around the player in which lights will be turned off
+    - `PowerSurgeDuration` (15) - The amount of time, in seconds, the surge lasts
+- `Summon` (cooldown) - Summons zombies from spectators.
+  - This ability is a command, type `.summon` into the console to use it.
+  - This has 2 additional float options:
+    - `SummonMinSpawn` (1) - The minimum amount summoned, given there are enough spectators.
+    - `SummonMaxSpawn` (5) - The max amount summoned, given there are enough spectators.
 
 Abilities with `(cooldown)` mean they have a cooldown and must be required in the ability cooldowns, even if you set it to 0.
 
