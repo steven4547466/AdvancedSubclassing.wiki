@@ -12,7 +12,7 @@ Subclass:
   debug: true
   # Makes chance to get classes additive instead of individual.
   additive_chance: false
-  # The seperator for spawn parameter arguments. Set this to (a) character(s) that are unique in class names, team names, etc.
+  # The separator for spawn parameter arguments. Set this to (a) character(s) that are unique in class names, team names, etc.
   spawn_parameter_separator: _
   # The default time the got class broadcast lasts, still can be overridden by specific classes.
   global_broadcast_time: 5
