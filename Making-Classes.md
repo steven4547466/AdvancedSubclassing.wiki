@@ -12,6 +12,12 @@ Maybe you don't want each chance to be individually calculated, this option allo
 ## Global broadcast timer
 This is the amount of time, in seconds, the got class broadcast message will remain. You can still override it with specific classes.
 
+## Spawn parameter separator
+The character(s) that separate spawn parameter arguments.
+
+## The localization features
+These are just string you can change into whatever you want. Introduced as localization features.
+
 # Making a subclass
 Making a subclass is really easy, and as of pre017, it got way easier. If you wanted to make a class called "Elite MTF" and give it to the NTF Commander, first you'll want to make a new `yml` file (I suggest opening up the folder with a code editor like `visual studio code` that provides syntax highlighting and easier file making) and place it in the folder of your choice, explained next. 
 
@@ -36,7 +42,27 @@ Once you do this, you **must** complete the following steps or the plugin will e
 
 This guide will use `Elite MTF` as the class, replace it appropriately.
 
-# Editing subclass options - Strings
+# Editing subclass options - affects users
+This allows you to define chances to get on a per-user basis. They still must have a role that's in `affects_roles`. It looks like this: 
+
+```yml
+affects_users:
+  76561198118318345@steam: 100
+```
+
+This would give the player with the steam id of `76561198118318345` a 100% chance to get the class. Set this to `{}` to have none, or simply don't include `affects_users` in the file.
+
+# Editing subclass options - any permissions
+This is like `affects_users`, but with permissions. This allows you to give people with specific permissions subclasses for certain ranks. They look very similar: 
+
+```yml
+any_permissions:
+  test: 100
+```
+
+This gives anyone with `sc.test` a 100% chance to get the class, given their role is listed in `affects_roles`. Notice how the permission is `sc.test` and not just `test`, they must have the `sc` prefix to work. If you want only them to get the class, set the regular `ChanceToGet` to 0.
+
+# Editing subclass options - strings
 These are the options that are strings, like cooldowns and cassie messages. Add this to your class yml file to register it.
 
 ```yml
@@ -51,6 +77,8 @@ string_options:
 - BadgeColor (optional) - The color of the badge. See [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/Colors) for a list of acceptable colors.
 - CassieMessage (optional) - A message that will be announced by CASSIE when this subclass spawns. This list does not repeat. See [here](https://steamcommunity.com/sharedfiles/filedetails/?id=1577299753) for a list of words and phrases CASSIE can say.
 - OutOfAbilityUses (optional) - The message people see when they run out of ability uses for any ability. `{ability}` is replaced with the ability name. This is **required** when you have any abilities with max uses.
+- HelpMessage (optional) - The message shown in player's consoles when they use the help command for this subclass.
+- Nickname (optional) - The nickname of the player when they get this subclass. `{name}` is replaced with their name. 
 
 You can put whatever you want in them, but you must have values for the options not labeled "optional" Though, if you have no abilities, you don't really need `AbilityCooldownMessage`, but it's safe to have the default in there.
 
@@ -76,6 +104,10 @@ Here's what each option does:
 - OnlyAffectsSpawnWave (optional) - If set to `true`, the subclass can only be given to a spawn wave. Defaults to `false`.
 - AffectsSpawnWave (optional) - If set to `true`, the subclass can be given to both individuals and spawn waves. Defaults to `false`.
 - GivenOnEscape (optional) - If set to `false`, the subclass will not be given to players after escaping. Defaults to `true`.
+- WaitForSpawnWaves (optional) - If set to `true`, this subclass will wait for a given number of spawn waves before spawning. Defaults to `false`.
+  - If you use this, you must have the integer option `NumSpawnWavesToWait` set to an integer or it will not work.
+  - There is an optional string option called `WaitSpawnWaveTeam` that tells it what team to wait for. By default it's `RIP` which in this context means count all spawn waves. Accepted values are `RIP`, `MTF`, and `CHI` as of now.
+- OnlyGivenOnEscape (optional) - If set to `true`, the subclass will only be given on escape. Defaults to `false`.
 
 # Editing subclass options - integers
 These are normally base stats of the class. It looks like this, all values must be present, even if they are 0, use -1 for default.
@@ -95,6 +127,8 @@ As stated above, you must have every value, use -1 for the default value.
 - ArmorOnSpawn - The armor the class has on spawn.
 - MaxAlive (optional) - The max number of people that can have this class at any given moment - disregarding spawn waves.
 - MaxSpawnPerRound (optional) - The max number of times this class can spawn per round. If this class is affecting a spawn wave, it is counted as `1`. Defaults to no max.
+- MaxPerSpawnWave (optional) - This caps how many people can get this class in a small period of time which makes it effective at capping the number when spawning players in a spawn wave.
+
 
 Armor is a value that decreases over the course of the game, unless given the ability that stops it from doing so.
 
@@ -179,7 +213,14 @@ ability_cooldowns:
   InvisibleUntilInteract: 5
 ```
 
-This value is a map of floats, you may use decimals. It may be empty, if that's the case, the value should be `ability_cooldowns: {}`. This list should contain all abilites that could have cooldowns that the class has, even if you set them to 0.
+This value is a map of floats, you may use decimals. It may be empty, if that's the case, the value should be `ability_cooldowns: {}`. This list should contain all abilities that could have cooldowns that the class has, even if you set them to 0.
+
+You may also set initial ability cooldowns in the same way under a key called `initial_ability_cooldowns`:
+```yml
+initial_ability_cooldowns:
+  InvisibleUntilInteract: 20
+```
+
 
 # Editing subclass options - advanced friendly fire rules
 With this list, you can give a subclass a list of other subclasses they can friendly fire upon.
@@ -199,8 +240,11 @@ roles_that_cant_damage:
 
 If you want it to be empty, you can use `roles_that_cant_damage: []` or just not include it. This has nothing to do with friendly fire, it's quite the opposite. This allows you to make spy classes where the normal classes can't fire on this particular subclass. If you're doing something like this, you may also want to edit the "EndsRoundWith" option (explained below).
 
+# Editing subclass options - can't damage
+This is the opposite of the roles that can't damage in that these are the roles that players with this subclass can't damage. It is set up in the exact same way as `roles_that_cant_damage`.
+
 # Editing subclass options - ends round with
-This is the [Team](https://github.com/steven4547466/AdvancedSubclassing/wiki/Teams) that players with this class can end the game with.
+This is the [Team](https://github.com/steven4547466/AdvancedSubclassing/wiki/Teams) that players with this class can end the game with. It also accepts `ALL` to end with any team.
 ```yml
 ends_round_with: RIP
 ```
@@ -221,7 +265,10 @@ escapes_as:
   not_cuffed: ChaosInsurgency
 ```
 
-If this is set to `None`, or is not provided, it will use the default. **This does not work on classes that cannot escape.**
+If this is set to `None`, or is not provided, it will use the default.
+
+# Editing subclass options - spawn parameters
+Spawn parameters are a way for you to define what needs to be present for the class to be spawned. It's explained more in-depth [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/spawn-parameters)
 
 # Others
 There are other config options not explained here, see [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-hit-effects) for information about on hit effects, [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-spawn-effects) for information about on spawn effects, and [here](https://github.com/steven4547466/AdvancedSubclassing/wiki/On-damaged-effects) for information about on damaged effects.
