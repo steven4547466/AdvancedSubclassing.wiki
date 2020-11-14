@@ -7,18 +7,36 @@ Check out [making classes](https://github.com/steven4547466/AdvancedSubclassing/
 #### Default config:
 ```yml
 Subclass:
-  is_enabled: true
+  is_enabled: false
   # Enable debug logs?
   debug: true
   # Makes chance to get classes additive instead of individual.
   additive_chance: false
+  # The seperator for spawn parameter arguments. Set this to (a) character(s) that are unique in class names, team names, etc.
+  spawn_parameter_seperator: _
   # The default time the got class broadcast lasts, still can be overridden by specific classes.
   global_broadcast_time: 5
+  # The message shown to players when they try to go invisible, but already are.
+  already_invisible_message: You're already invisible!
+  # The message shown to players when they fail to disguise.
+  disguise_failed_message: Disguise failed, your team, or SCPs, are the most within range.
+  # The message shown to players when their revive fails because they aren't near a dead body.
+  revive_failed_no_body_message: You must be near a dead body.
+  # The message shown to players when their revive fails because the body is not revivable.
+  cant_revive_message: This player is not revivable.
+  # The message shown to players when they use the help command and the class provided is not found.
+  help_no_class_found: Class not found!
+  # The message shown to players when they use the help command and the class provided has no help string.
+  help_no_help_found: Class has no help message!
+  # The message shown to players when they use the help command and provided no arguments.
+  help_no_arguments_provided: Please provide the class name if you don't have a subclass
+  # The message shown to players when they use the an ability that requires spectators and there are none.
+  no_available_spectators: There are no available spectators.
 ```
 
 #### Example Class config:
 ```yml
-name: Example Class2
+name: Example Class
 
 affects_roles:
 - ClassD
