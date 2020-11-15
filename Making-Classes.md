@@ -50,7 +50,7 @@ affects_users:
   76561198118318345@steam: 100
 ```
 
-This would give the player with the steam id of `76561198118318345` a 100% chance to get the class. Set this to `{}` to have none, or simply don't include `affects_users` in the file.
+This would give the player with the steam id of `76561198118318345` a 100% chance to get the class. Set this to `{}` to have none, or simply don't include `affects_users` in the file. Additive chance does not apply to this option.
 
 # Editing subclass options - any permissions
 This is like `affects_users`, but with permissions. This allows you to give people with specific permissions subclasses for certain ranks. They look very similar: 
@@ -60,7 +60,7 @@ any_permissions:
   test: 100
 ```
 
-This gives anyone with `sc.test` a 100% chance to get the class, given their role is listed in `affects_roles`. Notice how the permission is `sc.test` and not just `test`, they must have the `sc` prefix to work. If you want only them to get the class, set the regular `ChanceToGet` to 0.
+This gives anyone with `sc.test` a 100% chance to get the class, given their role is listed in `affects_roles`. Notice how the permission is `sc.test` and not just `test`, they must have the `sc` prefix to work. If you want only them to get the class, set the regular `ChanceToGet` to 0. Additive chance does not apply to this option.
 
 # Editing subclass options - strings
 These are the options that are strings, like cooldowns and cassie messages. Add this to your class yml file to register it.
