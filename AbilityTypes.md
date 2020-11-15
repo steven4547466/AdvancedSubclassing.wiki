@@ -82,6 +82,7 @@ Active abilities (ones that you need to use commands for, or require the user to
     - `InfectChance` (25) - The chance of an infection.
     - `InfectDelay` (10) - The time (in seconds) for the infected player to be respawned.
 - BackupCommand (cooldown) - Call for backup as MTF or Chaos. 
+  - This ability is a command. Type `.backup` into your attempt to activate. You can bind this to a key by typing `cmdbind <key> .backup` into your console.
   - Has 2 integer options:
     - `BackupMinSpawn` (3) - The minimum number of spawns (given there are enough spectators).
     - `BackupMaxSpawn` (7) - The maximum number of spawns (given there are enough spectators).
