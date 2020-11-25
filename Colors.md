@@ -1,1 +1,1 @@
-[Colors](https://en.scpslgame.com/index.php/Docs:Permissions#Colors)
+Here's a link to the [colors list](https://en.scpslgame.com/index.php/Docs:Permissions#Colors).
