@@ -1,17 +1,1 @@
-Theses are the colors that SCP: SL recognizes:
-- black
-- blue
-- cyan
-- darkblue
-- darkcyan
-- darkgray
-- darkgreen
-- darkmagenta
-- darkred
-- darkyellow
-- gray
-- green
-- magenta
-- red
-- white
-- yellow
+[Colors](https://en.scpslgame.com/index.php/Docs:Permissions#Colors)
