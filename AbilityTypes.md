@@ -90,6 +90,7 @@ Active abilities (ones that you need to use commands for, or require the user to
   - This ability is a command, type `.vent` into the console to use it (or to disable it while using it)
   - Has a cooldown (cooldown starts on command use, not when they end the vent)
   - `VentDuration` (15) float option - The duration of the vent if not cancelled early
+  - **Credit to Cyanox with Vent173 that was almost certainly the reason this ability was requested to be in this plugin. Join Dr. Bright's Discord [here](https://discord.gg/nQeAJ3NzGR)**
 - PowerSurge (cooldown)
   - This ability is a command, type `.surge` into the console to use it
   - Has a cooldown (cooldown starts on command use, not when the surge ends)
