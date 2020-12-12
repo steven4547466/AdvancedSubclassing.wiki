@@ -1,6 +1,6 @@
 Spawn parameters are more advanced spawn conditions. They define what/who needs to be present for the class to spawn.
-```yml
 It looks like this:
+```yml
 spawn_parameters:
   sc_Test1_Alive: 0
   role_ClassD_RangeMin: 3
