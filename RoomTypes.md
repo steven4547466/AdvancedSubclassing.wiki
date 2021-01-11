@@ -12,6 +12,7 @@
 - LczAirlock
 - Lcz173
 - Lcz173Armory
+- Lcz173Bottom
 - Lcz173Connector
 - LczClassDSpawn
 - LczChkpB
