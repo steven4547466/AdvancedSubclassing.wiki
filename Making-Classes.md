@@ -241,7 +241,7 @@ roles_that_cant_damage:
 If you want it to be empty, you can use `roles_that_cant_damage: []` or just not include it. This has nothing to do with friendly fire, it's quite the opposite. This allows you to make spy classes where the normal classes can't fire on this particular subclass. If you're doing something like this, you may also want to edit the "EndsRoundWith" option (explained below).
 
 # Editing subclass options - can't damage
-This is the opposite of the roles that can't damage in that these are the roles that players with this subclass can't damage. It is set up in the exact same way as `roles_that_cant_damage`.
+This is the opposite of the roles that can't damage in that these are the roles that players with this subclass can't damage. It is set up in the exact same way as `roles_that_cant_damage` with `cant_damage` being the main key.
 
 # Editing subclass options - ends round with
 This is the [Team](https://github.com/steven4547466/AdvancedSubclassing/wiki/Teams) that players with this class can end the game with. It also accepts `ALL` to end with any team.
