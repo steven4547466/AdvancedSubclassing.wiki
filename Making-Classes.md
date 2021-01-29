@@ -9,6 +9,9 @@ If you believe you've encountered an issue, there is a `debug` option that is se
 Maybe you don't want each chance to be individually calculated, this option allows you to make chances for classes additive. This affects all classes. The option is called `additive_chance`, it's false by default.
   - This basically means that if you have a subclass with a 50% chance and another with 50% chance that affect the same role, you're bound to get one or the other.
 
+## Weighted chance
+This is basically the same as additive chance with the added benefit of weighing the chance so your additive chances don't need to add to 100. Make sure to set up BaseWeights in the main config file for the default roles as they're all 0 by default!
+
 ## Global broadcast timer
 This is the amount of time, in seconds, the got class broadcast message will remain. You can still override it with specific classes.
 
@@ -165,6 +168,9 @@ This value is a list, there must be at least one value in this list.
 
 # Editing subclass options - spawn items
 These are the items the class will spawn with, this will override the default spawn items. To use the default, this should be empty (`Elite MTF: {}`). This is a dictionary (key/value pair) of integers (non-decimal numbers) to another dictionary of [ItemTypes](https://github.com/steven4547466/AdvancedSubclassing/wiki/ItemTypes) to floats (decimal numbers).
+
+Spawn items now supports custom items from 3rd party plugins if they register their plugin's methods through the Subclass API!
+
 ```yml
 spawn_items:
   0:
