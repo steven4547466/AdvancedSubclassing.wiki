@@ -37,6 +37,7 @@ Active abilities (ones that you need to use commands for, or require the user to
   - This ability has an additional optional float option called `LifeStealPercent` where the value provided is the percent of health they heal based on the amount of damage they did. The default value is 2. 
 - Zombie106 (106 specific) - Instead of dying in the pocket dimension, players are turned into zombies and teleported to a random room in the Heavy Containment Zone
   - This ability has an additional optional int option called `Zombie106Health` which defines how much health the player gets on spawn when failing an escape.
+  - As of 1.3.0 this ability also has an optional float option called `Zombie106NeededKills` which defines how many kills 106 needs to get per each zombie spawn. A value of 1 is the same as every kill is a zombie. A value of 2 is every other kill and so on.
 - FlashOnCommand (cooldown) - Drops a flash on the player that ignites in 300 milliseconds, acts as if the player threw the flash.
   - This ability is a command. Type `.flash` into your console to activate. You can bind this to a key by typing `cmdbind <key> .flash` into your console.
   - This ability has an additional float option called `FlashOnCommandFuseTimer` which is the fuse time (in seconds) of the flashbang. The default fuse timer is `0.3`, or 300 milliseconds.
