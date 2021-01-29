@@ -15,6 +15,9 @@
   - [Effects](https://github.com/steven4547466/AdvancedSubclassing/wiki/Effects)
   - [Colors](https://github.com/steven4547466/AdvancedSubclassing/wiki/Colors)
 
-- [API](https://github.com/steven4547466/AdvancedSubclassing/wiki/API)
+- For Developers
+  - [API](https://github.com/steven4547466/AdvancedSubclassing/wiki/API)
+  - [Events](https://github.com/steven4547466/AdvancedSubclassing/wiki/Events)
+  - [Custom Weapons](https://github.com/steven4547466/AdvancedSubclassing/wiki/Custom-Weapons)
 
 - [Porting to Pre017](https://github.com/steven4547466/AdvancedSubclassing/wiki/Porting-to-Pre017--configuration)
