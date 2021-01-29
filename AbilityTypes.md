@@ -92,16 +92,54 @@ Active abilities (ones that you need to use commands for, or require the user to
   - `VentDuration` (15) float option - The duration of the vent if not cancelled early
   - **Credit to Cyanox with Vent173 that was almost certainly the reason this ability was requested to be in this plugin. Join Dr. Bright's Discord [here](https://discord.gg/nQeAJ3NzGR)**
 - PowerSurge (cooldown)
-  - This ability is a command, type `.surge` into the console to use it
+  - This ability is a command, type `.surge` into the console to use it. You can bind this to a key by typing `cmdbind <key> .surge` into your console.
   - Has a cooldown (cooldown starts on command use, not when the surge ends)
   - Has 2 float options:
     - `PowerSurgeRadius` (30) - The radius around the player in which lights will be turned off
     - `PowerSurgeDuration` (15) - The amount of time, in seconds, the surge lasts
 - `Summon` (cooldown) - Summons zombies from spectators.
-  - This ability is a command, type `.summon` into the console to use it.
+  - This ability is a command, type `.summon` into the console to use it. You can bind this to a key by typing `cmdbind <key> .summon` into your console.
   - This has 2 additional float options:
     - `SummonMinSpawn` (1) - The minimum amount summoned, given there are enough spectators.
     - `SummonMaxSpawn` (5) - The max amount summoned, given there are enough spectators.
+- `CantBeInfected` - Prevents the player from being infected
+  - Works with Scp008X as well!
+- `Punch` (cooldown) - A punch that uses stamina.
+  - This ability is a command, type `.punch` into the console to use it. You can bind this to a key by typing `cmdbind <key> .punch` into your console.
+  - Has 3 float options:
+    - `PunchStaminaUse`(10) - The amount of stamina to use from 0 to 100.
+    - `PunchRange` (1.3) - The range of the punch.
+    - `PunchDamage` - The damage of the punch.
+- `Stun` (cooldown) - Stuns the player in front of you for a short period of time.
+  - This ability is a command, type `.stun` into the console to use it. You can bind this to a key by typing `cmdbind <key> .stun` into your console.
+  - Has 3 float options:
+    - `StunDuration`(3) - The duration of the stun.
+    - `StunRange` (1.3) - The range of the stun.
+    - `StunDamage` - The damage of the stun.
+- `Bloodlust` (cooldown) - Enter a bloodlust, gaining speed.
+  - This ability is a command, type `.lust` into the console to use it. You can bind this to a key by typing `cmdbind <key> .lust` into your console.
+  - Has 1 float option:
+    - `BloodlustDuration` - The duration of the bloodlust.
+  - Has 1 integer option:
+    - `BloodlustIntensity` - The intensity of Scp207 given to the player (makes them faster).
+- `Disarm` (cooldown) - Disarms the player in front of you (or the players around you).
+  - This ability is a command, type `.disarm` into the console to use it. You can bind this to a key by typing `cmdbind <key> .disarm` into your console.
+  - Has 1 boolean option:
+    - `DisarmSphere` (false) - Whether or not the disarm is a sphere around the player or the player they're looking at.
+  - Has 1 float option:
+    - `DisarmRange` (1.3) - The range of the disarm.
+- `Fake` (cooldown) - Fake your death for a short period of time, ensnaring you and making you invisible, spawning a ragdoll as if you were killed.
+  - This ability is a command, type `.fake` into the console to use it. You can bind this to a key by typing `cmdbind <key> .fake` into your console.
+  - Has 1 float option:
+    - `FakeDuration` - The duration of the fake death.
+- `Corrupt` (cooldown) - Slows down players in a sphere around you.
+  - This ability is a command, type `.corrupt` into the console to use it. You can bind this to a key by typing `cmdbind <key> .corrupt` into your console.
+  - Has 2 float options:
+    - `CorruptRange` (10) - The range of the slow around the player.
+    - `CorruptDuration` (3) - The duration of the slow.
+- `Multiply` (cooldown) - Spawns a new player from spectators of the same role with reduced health after the cooldown time.
+  - Has 1 float option:
+    - `MultiplyHealthPercent` (25) - The percent of health the new player spawns with (100 would be normal health, 50 would be half, etc.).
 
 Abilities with `(cooldown)` mean they have a cooldown and must be required in the ability cooldowns, even if you set it to 0.
 
