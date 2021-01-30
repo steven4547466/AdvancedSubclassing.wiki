@@ -1,6 +1,6 @@
 As of 1.3.0, AdvancedSubclassing allows 3rd party plugins to register 2 methods to obtain and callback to register custom weapons.
 
-The method you should do this under is in the API and is called `RegisterCustomWeaponGetter(MethodInfo, MethodInfo)`. This method takes 2 `MethodInfo`s. 
+The method you should do this under is in the API and is called `RegisterCustomWeaponGetter(MethodInfo, MethodInfo)`. This method takes 2 `MethodInfo`s. Both of these methods **must** be static. 
 
 The first one is the weapon getter, this method must **accept** a single string value being the name of the weapon AdvancedSubclassing is trying to find. The method **must** return null or an `ItemSyncInfo`. An `ItemSyncInfo` with the `id` set to `ItemType.None` will be treated as a null return.
 
