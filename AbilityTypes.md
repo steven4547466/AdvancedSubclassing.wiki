@@ -15,6 +15,7 @@ Active abilities (ones that you need to use commands for, or require the user to
 - Disable173Stop - Stops the player from stopping 173.
 - Revive (cooldown) - Allows the player to revive people that were on their team and have not yet respawned.
   - This ability uses a command. Typing `.revive` into the console will trigger it. You can bind this to a key by typing `cmdbind <key> .revive` into your console.
+  - This ability has an additional float option called `PercentHealthOnRevive`, it is not required, the default value is 100. This is the percentage of health the player gets on respawn (based off of their classes health).
 - Echolocate (cooldown) - Allows 939 to type `.locate` in their console to show all players in a configurable radius, defaulting to 10.
   - This ability has an additional float option called `EcholocateRadius`, it is not required, the default value is 10. You can bind this to a key by typing `cmdbind <key> .locate` into your console.
 - Scp939Vision - Gives the player 939-like vision and allows them to use `.locate`, if given the Echolocate ability. 
@@ -29,6 +30,7 @@ Active abilities (ones that you need to use commands for, or require the user to
   - This ability has an additional float option called `NimbleChance`, it is optional and its default value is 15.
 - Necromancy (cooldown) - Gives the player the ability to revive dead people from any team and they can hurt anyone but you.
   - This ability is a command. Type `.necro` into your console while near a dead body to activate. You can bind this to a key by typing `cmdbind <key> .necro` into your console.
+  - This ability has an additional float option called `PercentHealthOnNecro`, it is not required, the default value is 100. This is the percentage of health the zombie gets on respawn (based off of zombie base health).
 - FlashImmune - Makes the player immune to flashbangs, but blurs their vision and slows them.
 - GrenadeImmune - Makes the player immune to frag grenades, but heavily blurs their vision and slows them.
 - CantBeSacraficed - Prevents the player from going into the femur breaker.
@@ -141,6 +143,7 @@ Active abilities (ones that you need to use commands for, or require the user to
 - `Multiply` (cooldown) - Spawns a new player from spectators of the same role with reduced health after the cooldown time.
   - Has 1 float option:
     - `MultiplyHealthPercent` (25) - The percent of health the new player spawns with (100 would be normal health, 50 would be half, etc.).
+- `CantEscape` - Stops the player from being able to escape.
 
 Abilities with `(cooldown)` mean they have a cooldown and must be required in the ability cooldowns, even if you set it to 0.
 
