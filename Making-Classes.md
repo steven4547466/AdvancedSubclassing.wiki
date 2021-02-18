@@ -247,7 +247,29 @@ roles_that_cant_damage:
 If you want it to be empty, you can use `roles_that_cant_damage: []` or just not include it. This has nothing to do with friendly fire, it's quite the opposite. This allows you to make spy classes where the normal classes can't fire on this particular subclass. If you're doing something like this, you may also want to edit the "EndsRoundWith" option (explained below).
 
 # Editing subclass options - can't damage
-This is the opposite of the roles that can't damage in that these are the roles that players with this subclass can't damage. It is set up in the exact same way as `roles_that_cant_damage` with `cant_damage` being the main key.
+This is the other side of roles that can't damage in that these are the roles that players with this subclass can't damage. It is set up in the exact same way as `roles_that_cant_damage` with `cant_damage` being the main key.
+
+# Editing subclass options - can't damage teams
+This is a list of [Teams](https://github.com/steven4547466/AdvancedSubclassing/wiki/Teams) that a player with this subclass can't damage.
+
+```yml
+cant_damage_teams:
+- CDP
+```
+
+# Editing subclass options - teams that can't damage
+This is the other side of can't damage teams. This is a list of [Teams](https://github.com/steven4547466/AdvancedSubclassing/wiki/Teams) that this player cannot be damaged by. It is set up in the same way as `cant_damage_teams`, but the primary key is `teams_that_cant_damage`.
+
+# Editing subclass options - can't damage subclasses
+This is a list of subclass names that a player with this subclass can't damage. This is case-sensitive.
+
+```yml
+cant_damage_subclasses:
+- TestClass
+```
+
+# Editing subclass options - subclasses that can't damage
+This is the other side of can't damage subclasses. These are the names of the subclasses that a player with this subclass are immune to. This is case-sensitive. It is set up the same way as `cant_damage_subclasses`.
 
 # Editing subclass options - ends round with
 This is the [Team](https://github.com/steven4547466/AdvancedSubclassing/wiki/Teams) that players with this class can end the game with. It also accepts `ALL` to end with any team.
